@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ravindra Mohite is an MCA student and aspiring software developer skilled in PHP, Python, Java and SQL.">
+<title>Ravindra Mohite — Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--soft:#f1f5f9;--bg:#f8fafc;--accent:#0f766e;--acc2:#6d28d9;--card:#fff;--max:1120px;--h:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6edf7;--muted:#93a1b8;--line:#1e2a44;--soft:#121a30;--bg:#080c18;--accent:#5eead4;--acc2:#a78bfa;--card:#0e1528;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e6edf7;--muted:#93a1b8;--line:#1e2a44;--soft:#121a30;--bg:#080c18;--accent:#5eead4;--acc2:#a78bfa;--card:#0e1528;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background-image:radial-gradient(60% 40% at 85% 0%,color-mix(in srgb,var(--acc2) 22%,transparent),transparent),radial-gradient(50% 35% at 0% 10%,color-mix(in srgb,var(--accent) 18%,transparent),transparent);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+.container{width:min(var(--max),calc(100% - 36px));margin-inline:auto}
+header{position:sticky;top:calc(10px + env(safe-area-inset-top,0px));z-index:20;margin:10px auto 0;width:min(var(--max),calc(100% - 24px))}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 18px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(14px);flex-wrap:wrap;width:100%}
+.logo{font:700 1.1rem var(--h)}.logo span{color:var(--accent)}
+.nl{display:flex;gap:4px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}.nl a{padding:7px 12px;border-radius:999px}.nl a:hover{background:var(--soft);color:var(--ink)}
+.hero{padding:90px 0 70px}.av{display:inline-flex;align-items:center;gap:10px;font:500 .78rem var(--m);color:var(--accent);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 25%,transparent)}
+h1{max-width:900px;margin:26px 0 20px;font:700 clamp(2.6rem,8vw,5.6rem)/1 var(--h);letter-spacing:-.04em}
+h1 .l{background:linear-gradient(90deg,var(--accent),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:640px;color:var(--muted);font-size:1.15rem;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:1px solid var(--line);border-radius:12px;font-weight:600;font-size:.92rem;background:var(--card);color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.btn.p{background:linear-gradient(90deg,var(--accent),var(--acc2));border:0;color:#04121a}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}.stats div{padding:14px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}.stats b{display:block;font:700 1.6rem var(--h);color:var(--accent)}.stats span{font-size:.8rem;color:var(--muted)}
+section.s{padding:64px 0}.eyebrow{font:500 .75rem var(--m);text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}.eyebrow:before{content:"// "}
+h2{margin:8px 0 28px;font:700 clamp(1.9rem,4.4vw,2.9rem)/1.1 var(--h);letter-spacing:-.03em}
+.ag{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}.ag p{color:var(--muted);margin:0 0 14px}
+.facts,.skill,.project,.contact,.stats div{box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 4%,transparent)}
+.facts{padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--card);align-self:start}
+.fact{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.9rem}.fact:first-child{padding-top:0}.fact:last-child{padding-bottom:0;border:0}
+.fact span:first-child{color:var(--muted);font-family:var(--m);font-size:.8rem}.fact span:last-child{text-align:right;font-weight:600}.fact small{font-weight:400;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project:first-child{grid-column:span 2}
+.project{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--card);transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-4px);border-color:var(--accent)}
+.preview{height:110px;display:flex;align-items:flex-end;padding:0 22px;font:700 4rem/1 var(--h);color:transparent;-webkit-text-stroke:1.5px var(--accent);background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 14%,transparent),color-mix(in srgb,var(--acc2) 14%,transparent))}
+.pb{padding:20px 22px 22px;display:flex;flex-direction:column;min-height:210px}.pl{display:flex;justify-content:space-between;margin-bottom:10px}
+.num{font:500 .72rem var(--m);color:var(--muted)}.status{font:500 .68rem var(--m);color:var(--accent);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+h3{margin:0 0 8px;font:700 1.2rem var(--h)}.pb p,.skill p{margin:0;color:var(--muted);font-size:.9rem}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.tag{padding:4px 9px;border-radius:8px;background:var(--soft);color:var(--ink);font:500 .72rem var(--m)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.skill{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.skill h3{font-size:1.02rem}.skill .eyebrow:before{content:""}
+.contact{padding:clamp(26px,5vw,52px);border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--card)),color-mix(in srgb,var(--acc2) 10%,var(--card)))}
+.form{max-width:520px;margin-top:22px}input,textarea,select{width:100%;padding:12px;margin:6px 0;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);border-color:transparent}
+.ok{color:var(--accent);font-weight:600;min-height:1.4em}
+#cb{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15}
+#cbt{background:linear-gradient(90deg,var(--accent),var(--acc2));color:#04121a;border:0;border-radius:999px;padding:13px 22px;font-weight:700;cursor:pointer}
+#cbw{display:none;width:min(340px,calc(100vw - 36px));background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+#cbm{height:260px;overflow-y:auto;padding:10px;font-size:.9rem}.m{margin:6px 0;padding:8px 11px;border-radius:12px;max-width:88%}.u{background:var(--accent);color:#04121a;margin-left:auto}.b{background:var(--soft);border:1px solid var(--line)}
+#cbf{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line)}#cbf input{margin:0}
+footer{padding:28px 0;color:var(--muted);font:500 .78rem var(--m);border-top:1px solid var(--line)}
+@media(max-width:860px){.projects{grid-template-columns:1fr 1fr}.project:first-child{grid-column:span 2}}
+@media(max-width:620px){.ag,.projects{grid-template-columns:1fr}.project:first-child{grid-column:auto}.hero{padding:60px 0 44px}.nl a{padding:6px 9px}}
+</style></head><body>
+<header><nav><a class="logo" href="#top">Ravindra<span>.</span></a><div class="nl"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+<section class="hero"><div class="container"><span class="av"><i class="dot"></i>Open to entry-level IT roles</span>
+<h1>Ravindra Mohite. <span class="l">Aspiring software developer.</span></h1>
+<p class="lead">MCA student at Bharati Vidyapeeth IMED, Pune. I build practical web applications with PHP, MySQL, Python and Java.</p>
+<div class="actions"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div><div class="stats"><div><b>8.14</b><span>B.Sc. CGPA</span></div><div><b>3</b><span>Certificates</span></div></div></div></section>
+
+<section class="s" id="about"><div class="container"><div class="eyebrow">About</div><h2>A practical builder.</h2><div class="ag"><div>
+<p>I am a recent B.Sc. Computer Science graduate with working knowledge of programming, web development and databases. I like turning everyday needs such as billing, orders, inventory and budgeting into simple, usable systems.</p>
+<p>I have also completed data analytics job simulations with Deloitte and TATA, and I am looking to grow in the IT field.</p></div>
+<div class="facts"><div class="fact"><span>Location</span><span>Sangli, Maharashtra</span></div><div class="fact"><span>Studying</span><span>MCA, IMED Pune</span></div><div class="fact"><span>Languages</span><span>English, Hindi, Marathi</span></div><div class="fact"><span>Focus</span><span>Web development, databases</span></div></div></div></div></section>
+
+<section class="s" id="skills"><div class="container"><div class="eyebrow">Skills</div><h2>Tools I work with.</h2><div class="sk"><div class="skill"><h3>Languages</h3><p>Python, Java, C, PHP, JavaScript</p></div><div class="skill"><h3>Web</h3><p>HTML, CSS, Bootstrap, Flask, JSP and Servlets</p></div><div class="skill"><h3>Databases</h3><p>SQL, MySQL, SQLite, DBMS</p></div><div class="skill"><h3>Concepts and tools</h3><p>OOP, data analysis, Git, XAMPP, VS Code</p></div></div></div></section>
+
+<section class="s" id="projects"><div class="container"><div class="eyebrow">Projects</div><h2>Selected work.</h2><div class="projects"><article class="project"><div class="preview">01</div><div class="pb"><div class="pl"><span class="num">01</span><span class="status">MCA Major Project</span></div><h3>Expense Tracker System</h3><p>Personal finance tracker with secure login, per-user privacy, income and expense management, custom categories, monthly budgets, reports and CSV export.</p><div class="tags"><span class=tag>Python</span><span class=tag>Flask</span><span class=tag>SQLite</span></div></div></article><article class="project"><div class="preview">02</div><div class="pb"><div class="pl"><span class="num">02</span><span class="status">PHP internship era</span></div><h3>Cafe Crown Billing System</h3><p>Cafe billing and order management: menu CRUD, automatic subtotal and total calculation, kitchen view, daily sales and expense reports.</p><div class="tags"><span class=tag>PHP</span><span class=tag>MySQL</span><span class=tag>JavaScript</span></div></div></article><article class="project"><div class="preview">03</div><div class="pb"><div class="pl"><span class="num">03</span><span class="status">Web store</span></div><h3>Medicare</h3><p>Online store for medicines, baby and personal-care products with customer login, orders and an admin panel for products, users and orders.</p><div class="tags"><span class=tag>PHP</span><span class=tag>MySQL</span><span class=tag>HTML/CSS</span></div></div></article><article class="project"><div class="preview">04</div><div class="pb"><div class="pl"><span class="num">04</span><span class="status">Front-end</span></div><h3>BookNest</h3><p>Online library and book store site with books, e-books, authors, categories, cart, checkout, membership and login pages.</p><div class="tags"><span class=tag>HTML</span><span class=tag>CSS</span><span class=tag>JavaScript</span></div></div></article><article class="project"><div class="preview">05</div><div class="pb"><div class="pl"><span class="num">05</span><span class="status">Java web app</span></div><h3>Premium Watch</h3><p>Role-based login for a watch store with admin and customer dashboards and a database schema.</p><div class="tags"><span class=tag>Java</span><span class=tag>Servlets</span><span class=tag>JSP</span><span class=tag>MySQL</span></div></div></article><article class="project"><div class="preview">06</div><div class="pb"><div class="pl"><span class="num">06</span><span class="status">Business site</span></div><h3>Mohite Overseas</h3><p>Responsive multi-page business website with about, contact and portfolio pages.</p><div class="tags"><span class=tag>HTML</span><span class=tag>CSS</span><span class=tag>Bootstrap</span></div></div></article><article class="project"><div class="preview">07</div><div class="pb"><div class="pl"><span class="num">07</span><span class="status">Business site</span></div><h3>Hotel Website</h3><p>Website for Mahadev Foods &amp; Rooms, a food and rooms business.</p><div class="tags"><span class=tag>HTML</span><span class=tag>CSS</span></div></div></article><article class="project"><div class="preview">08</div><div class="pb"><div class="pl"><span class="num">08</span><span class="status">First project</span></div><h3>Netflix Homepage Clone</h3><p>Front-end clone of the Netflix landing page.</p><div class="tags"><span class=tag>HTML</span><span class=tag>CSS</span></div></div></article></div></div></section>
+
+<section class="s" id="certs"><div class="container"><div class="eyebrow">Certificates</div><h2>Learning and experience.</h2><div class="sk"><div class="skill"><div class="eyebrow">Nov 3, 2026</div><h3>TATA — GenAI Powered Data Analytics</h3><p>Risk profiling, delinquency prediction with AI, data storytelling and an AI-driven collections strategy. Issued via Forage.</p></div><div class="skill"><div class="eyebrow">Oct 17, 2026</div><h3>Deloitte — Data Analytics Job Simulation</h3><p>Practical tasks in data analysis and forensic technology. Issued via Forage.</p></div><div class="skill"><div class="eyebrow">Dec 2025</div><h3>PHP Programming Internship</h3><p>One-month internship certificate from Vinayak IT Solutions.</p></div></div></div></section>
+
+<section class="s" id="education"><div class="container"><div class="eyebrow">Education</div><h2>Academic background.</h2><div class="facts"><div class="fact"><span>Pursuing</span><span>Master of Computer Science<br><small>Bharati Vidyapeeth IMED, Pune</small></span></div><div class="fact"><span>2023–2026</span><span>B.Sc. Computer Science<br><small>Sadguru Gadge Maharaj College, Karad · CGPA 8.14</small></span></div><div class="fact"><span>2023</span><span>HSC<br><small>SNK Jr. College, Karad · 55.50%</small></span></div><div class="fact"><span>2021</span><span>SSC<br><small>Loknete Mohanrao Kadam Vidyalaya, Soholi · 73.80%</small></span></div></div></div></section>
+
+<section class="s" id="contact"><div class="container"><div class="contact"><div class="eyebrow">Contact</div><h2 style="margin-bottom:12px">Let’s connect.</h2>
+<p class="lead">Send a message (saved to a database) or start a WhatsApp chat.</p>
+<div class="actions"><a class="btn p" href="mailto:ravindramohite7773@gmail.com">ravindramohite7773@gmail.com</a><a class="btn" href="tel:+918010504492">+91 80105 04492</a><a class="btn" style="background:#25d366;border-color:#25d366;color:#fff" target="_blank" rel="noopener" href="https://wa.me/918010504492?text=Hi%20Ravindra%2C%20I%20saw%20your%20portfolio.">WhatsApp</a></div>
+<form class="form" id="cf" onsubmit="return false"><input id="cn" placeholder="Your name" required><input id="ce" type="email" placeholder="Your email"><textarea id="cm" rows="4" placeholder="Message" required></textarea><button class="btn p" id="cs">Send message</button> <button class="btn" id="cw">Send via WhatsApp</button><p class="ok" id="cst"></p></form></div></div></section>
+</main>
+<footer><div class="container">© 2026 Ravindra Mohite · Built with an AI builder</div></footer>
+<div id="cb"><div id="cbw"><div id="cbm"></div><div id="cbf"><input id="cbi" placeholder="Ask about Ravindra…"><button class="btn p" id="cbs" style="padding:8px 14px">Send</button></div></div><button id="cbt">Ask AI</button></div>
+<script>
+const $=s=>document.querySelector(s),WA="918010504492";
+let db=null,uid=null;
+(async()=>{try{if(!window.claude)return;const u=await claude.use("user");uid=u&&u.id?await u.id():null;db=await claude.use("db")}catch(e){}})();
+async function save(kind,data){const at=Date.now(),rec={kind,...data,at};
+ if(db&&uid){try{await db.collection("messages/"+uid+"/items").doc(kind+"-"+at).set(rec);return true}catch(e){}}
+ try{const a=JSON.parse(localStorage.getItem("q")||"[]");a.push(rec);localStorage.setItem("q",JSON.stringify(a))}catch(e){}
+ return false}
+$("#cs").onclick=async()=>{const n=$("#cn").value.trim(),m=$("#cm").value.trim();if(!n||!m){$("#cst").textContent="Please add your name and message.";return}
+ const ok=await save("contact",{name:n,email:$("#ce").value,message:m});$("#cst").textContent=ok?"Thanks! Your message was saved.":"Thanks! Saved on this device (sign in to store it in the database).";$("#cm").value=""};
+$("#cw").onclick=()=>{const n=$("#cn").value.trim(),m=$("#cm").value.trim();window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Hi Ravindra, I’m "+(n||"a visitor")+". "+m),"_blank")};
+const FACTS="You are the assistant on Ravindra Mohite’s portfolio. Answer briefly using only these facts. Ravindra: B.Sc. Computer Science 2023–2026 (CGPA 8.14), now pursuing MCA at Bharati Vidyapeeth IMED, Pune. Skills: Python, Java, C, PHP, JavaScript, HTML, CSS, Bootstrap, Flask, SQL, MySQL, SQLite, OOP. Projects: Expense Tracker (Flask, SQLite), Cafe Crown Billing (PHP, MySQL), Medicare store (PHP, MySQL), BookNest, Premium Watch (Java JSP), Mohite Overseas, Hotel website, Netflix clone. Certificates: TATA GenAI Data Analytics (Nov 2026), Deloitte Data Analytics (Oct 2026), PHP internship at Vinayak IT Solutions (Dec 2025). Email ravindramohite7773@gmail.com, phone +91 80105 04492, Sangli, Maharashtra. Looking for entry-level IT roles. If unknown, say so and suggest contacting him.";
+function fallback(q){q=q.toLowerCase();if(/skill|tech|language/.test(q))return"Python, Java, C, PHP, JavaScript, HTML, CSS, SQL/MySQL, Flask and OOP.";if(/project/.test(q))return"Expense Tracker (Flask), Cafe Crown Billing (PHP/MySQL), Medicare, BookNest, Premium Watch, Mohite Overseas, Hotel site and a Netflix clone.";if(/educ|study|degree|college|mca/.test(q))return"B.Sc. Computer Science (CGPA 8.14), now pursuing MCA at Bharati Vidyapeeth IMED, Pune.";if(/cert|intern/.test(q))return"TATA GenAI Data Analytics, Deloitte Data Analytics and a PHP internship at Vinayak IT Solutions.";if(/contact|email|phone|hire|reach/.test(q))return"Email ravindramohite7773@gmail.com or WhatsApp +91 80105 04492.";return"I can tell you about Ravindra’s skills, projects, education, certificates or how to contact him."}
+const hist=[];function add(t,c){const d=document.createElement("div");d.className="m "+c;d.textContent=t;$("#cbm").append(d);$("#cbm").scrollTop=1e9;return d}
+$("#cbt").onclick=()=>{const w=$("#cbw");w.style.display=w.style.display==="block"?"none":"block";if(!$("#cbm").children.length)add("Hi! Ask me about Ravindra’s skills, projects or education.","b")};
+async function send(){const q=$("#cbi").value.trim();if(!q)return;$("#cbi").value="";add(q,"u");const d=add("…","b");let a;
+ try{const sm=window.claude&&await claude.use("sample");if(!sm)throw 0;hist.push({role:"user",content:q});const r=await sm([{role:"user",content:FACTS+"\n\nVisitor question: "+q}],{cache:false});a=r.text}catch(e){a=fallback(q)}
+ d.textContent=a}
+$("#cbs").onclick=send;$("#cbi").onkeydown=e=>{if(e.key==="Enter")send()};
+</script>
+</body></html>
